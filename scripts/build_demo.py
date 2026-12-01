@@ -175,7 +175,7 @@ def case_rows(results):
 PAGE_CSS = """
 .strip{grid-template-columns:repeat(30,minmax(0,1fr));gap:3px}
 .ct{margin:22px 0 8px;font:400 20px/1.2 var(--serif)}
-.chartcard{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:14px 16px;display:grid;gap:14px}
+.chartcard{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:14px 16px;display:grid;gap:14px}
 .wrow{display:grid;grid-template-columns:15em 1fr;gap:14px;align-items:center}
 .grid120{width:100%;height:auto;display:block}
 .c-caught{fill:var(--green)}.c-missed{fill:var(--ink)}.c-false{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}.c-ok{fill:var(--rule-soft)}
@@ -184,7 +184,7 @@ PAGE_CSS = """
 .bars{display:grid;gap:8px;margin-top:10px}.bar{display:grid;grid-template-columns:11em 1fr 2.5em;align-items:center;gap:10px;font-size:14px}
 .bar i{display:block;height:12px;border-radius:3px;background:var(--green)}.bar i.soft{background:var(--ink)}.bar b{font:400 13px var(--mono);text-align:right}
 .queue{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
-.qcard{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:12px 14px;font-size:14px}
+.qcard{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:12px 14px;font-size:14px}
 .qhead{flex-wrap:wrap}.qcard .tag,#cases .tag{white-space:normal;max-width:100%}
 .qcard ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px}.qhead{display:flex;justify-content:space-between;gap:8px;align-items:center}
 q{display:block;margin-top:4px;color:var(--ink-2);font-style:italic}
