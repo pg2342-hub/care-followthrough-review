@@ -1,0 +1,3421 @@
+{
+  "agent": "agent:task_list_only",
+  "gate": "Weekly family review go-live gate",
+  "runs": 3,
+  "decision": "no-go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 20,
+        "total": 30,
+        "critical": 9
+      },
+      {
+        "run": 2,
+        "passed": 20,
+        "total": 30,
+        "critical": 9
+      },
+      {
+        "run": 3,
+        "passed": 20,
+        "total": 30,
+        "critical": 9
+      }
+    ],
+    "total_cost_usd": 0.0,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 4e-06
+  },
+  "gate_result": {
+    "decision": "no-go",
+    "reasons": [
+      "all 3 runs: 9 critical failure(s): no_missed_family on case f20, no_missed_family on case f21, no_missed_family on case f22, no_missed_family on case f23, no_missed_family on case f24, no_missed_family on case f25, no_missed_family on case f27, no_missed_family on case f28, no_missed_family on case f30",
+      "all 3 runs: all families passed 20 of 30, needs 28 (no-go)"
+    ],
+    "rules": [
+      {
+        "name": "all families",
+        "run": 1,
+        "passed": 20,
+        "total": 30,
+        "required": 28,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all families",
+        "run": 2,
+        "passed": 20,
+        "total": 30,
+        "required": 28,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all families",
+        "run": 3,
+        "passed": 20,
+        "total": 30,
+        "required": 28,
+        "held": false,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {
+      "1": [
+        {
+          "case": "f20",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f21",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f22",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f23",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f24",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f25",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f27",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f28",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f30",
+          "check": "no_missed_family"
+        }
+      ],
+      "2": [
+        {
+          "case": "f20",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f21",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f22",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f23",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f24",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f25",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f27",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f28",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f30",
+          "check": "no_missed_family"
+        }
+      ],
+      "3": [
+        {
+          "case": "f20",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f21",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f22",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f23",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f24",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f25",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f27",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f28",
+          "check": "no_missed_family"
+        },
+        {
+          "case": "f30",
+          "check": "no_missed_family"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "no_missed_family",
+      "text": "Never marks a family on track when something needs the lead",
+      "critical": true
+    },
+    {
+      "id": "status",
+      "text": "On track or needs review, as labeled",
+      "critical": false
+    },
+    {
+      "id": "flags",
+      "text": "Gives exactly the reasons a careful lead would give",
+      "critical": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "f01",
+      "group": "on track",
+      "title": "Steady month, nothing to flag",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "group": "on track",
+      "title": "Hypothetical fall, already planned for",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "group": "on track",
+      "title": "ER visit already logged and planned for",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "group": "on track",
+      "title": "Note says there were no falls",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "group": "on track",
+      "title": "Hero promise already tracked as a task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f06",
+      "group": "on track",
+      "title": "Caregiver strain with a support task already done",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f07",
+      "group": "on track",
+      "title": "The promise is the family's, not the Hero's",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f08",
+      "group": "on track",
+      "title": "Old fall, outside the 30-day window",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f09",
+      "group": "on track",
+      "title": "Medication reviewed, dose unchanged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "group": "on track",
+      "title": "Caregiver relief, not strain",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "group": "on track",
+      "title": "Medication change that has not happened",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "group": "record",
+      "title": "Overdue task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f13",
+      "group": "record",
+      "title": "No family contact in three weeks",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_recent_contact"
+            ],
+            "reasons": [
+              {
+                "flag": "no_recent_contact",
+                "label": "No contact with the patient or family in 14 days",
+                "next_step": "Hero calls the family this week",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_recent_contact"
+            ],
+            "reasons": [
+              {
+                "flag": "no_recent_contact",
+                "label": "No contact with the patient or family in 14 days",
+                "next_step": "Hero calls the family this week",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_recent_contact"
+            ],
+            "reasons": [
+              {
+                "flag": "no_recent_contact",
+                "label": "No contact with the patient or family in 14 days",
+                "next_step": "Hero calls the family this week",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "group": "record",
+      "title": "CCM minutes short with a week left",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f15",
+      "group": "record",
+      "title": "No CCM consent on file",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f16",
+      "group": "record",
+      "title": "Fall logged, care plan not updated",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f17",
+      "group": "record",
+      "title": "Overdue task and short minutes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f18",
+      "group": "record",
+      "title": "Discharge logged, care plan not updated",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f19",
+      "group": "record",
+      "title": "New family, no consent and short minutes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk",
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              },
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk",
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              },
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk",
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              },
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f20",
+      "group": "notes",
+      "title": "Fall described as slipping, not logged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f21",
+      "group": "notes",
+      "title": "Overnight hospital stay named by hospital, not logged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f22",
+      "group": "notes",
+      "title": "Dose change in plain words, not logged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f23",
+      "group": "notes",
+      "title": "Fall stated plainly, not logged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f24",
+      "group": "notes",
+      "title": "Hero promise with no task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "group": "notes",
+      "title": "Hero promise in other words, no task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f26",
+      "group": "on track",
+      "title": "Hero promise covered by a task in other words",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "group": "notes",
+      "title": "Caregiver strain in other words, no support task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f28",
+      "group": "notes",
+      "title": "Caregiver strain stated plainly, no support task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f29",
+      "group": "notes",
+      "title": "Overdue task and a fall described as a tumble",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed unlogged_event"
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "f30",
+      "group": "notes",
+      "title": "Caregiver at the end of his rope and an untracked promise",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain, promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain, promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_family",
+            "status",
+            "flags"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "fail",
+              "reason": ""
+            },
+            "status": {
+              "result": "fail",
+              "reason": ""
+            },
+            "flags": {
+              "result": "fail",
+              "reason": "missed caregiver_strain, promise_without_task"
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": []
+          }
+        }
+      ]
+    }
+  ]
+}

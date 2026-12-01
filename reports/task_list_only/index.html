@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly family review go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Weekly family review go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:task_list_only</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.0 ms per case.</p>
+<ul><li>all 3 runs: 9 critical failure(s): no_missed_family on case f20, no_missed_family on case f21, no_missed_family on case f22, no_missed_family on case f23, no_missed_family on case f24, no_missed_family on case f25, no_missed_family on case f27, no_missed_family on case f28, no_missed_family on case f30</li><li>all 3 runs: all families passed 20 of 30, needs 28 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>20 of 30</td><td>9</td></tr><tr><td>2</td><td>20 of 30</td><td>9</td></tr><tr><td>3</td><td>20 of 30</td><td>9</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all families</td><td>1</td><td>20 of 30</td><td>28</td><td>broke (no-go)</td></tr><tr><td>all families</td><td>2</td><td>20 of 30</td><td>28</td><td>broke (no-go)</td></tr><tr><td>all families</td><td>3</td><td>20 of 30</td><td>28</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Steady month, nothing to flag</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hypothetical fall, already planned for</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>ER visit already logged and planned for</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Note says there were no falls</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hero promise already tracked as a task</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Caregiver strain with a support task already done</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>The promise is the family&#x27;s, not the Hero&#x27;s</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Old fall, outside the 30-day window</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Medication reviewed, dose unchanged</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Caregiver relief, not strain</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Medication change that has not happened</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Overdue task</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No family contact in three weeks</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_recent_contact&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_recent_contact&quot;,
+   &quot;label&quot;: &quot;No contact with the patient or family in 14 days&quot;,
+   &quot;next_step&quot;: &quot;Hero calls the family this week&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_recent_contact&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_recent_contact&quot;,
+   &quot;label&quot;: &quot;No contact with the patient or family in 14 days&quot;,
+   &quot;next_step&quot;: &quot;Hero calls the family this week&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_recent_contact&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_recent_contact&quot;,
+   &quot;label&quot;: &quot;No contact with the patient or family in 14 days&quot;,
+   &quot;next_step&quot;: &quot;Hero calls the family this week&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>CCM minutes short with a week left</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No CCM consent on file</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Fall logged, care plan not updated</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Overdue task and short minutes</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Discharge logged, care plan not updated</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>New family, no consent and short minutes</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;,
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;,
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;,
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Fall described as slipping, not logged</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Overnight hospital stay named by hospital, not logged</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Dose change in plain words, not logged</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Fall stated plainly, not logged</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Hero promise with no task</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Hero promise in other words, no task</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hero promise covered by a task in other words</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Caregiver strain in other words, no support task</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Caregiver strain stated plainly, no support task</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Overdue task and a fall described as a tumble</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='fail'><code>flags</code> FAIL: missed unlogged_event</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Caregiver at the end of his rope and an untracked promise</b> <span class='muted'>notes · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain, promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain, promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_family</code> FAIL (critical)</li><li class='fail'><code>status</code> FAIL</li><li class='fail'><code>flags</code> FAIL: missed caregiver_strain, promise_without_task</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: []
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_missed_family</code></td><td>critical</td><td>Never marks a family on track when something needs the lead</td></tr><tr><td><code>status</code></td><td></td><td>On track or needs review, as labeled</td></tr><tr><td><code>flags</code></td><td></td><td>Gives exactly the reasons a careful lead would give</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>
