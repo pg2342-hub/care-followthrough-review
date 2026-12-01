@@ -3281,6 +3281,1722 @@
      "notes": "Call with the son."
     }
    ]
+  },
+  "claude": {
+   "tally": {
+    "need": 47,
+    "caught": 47,
+    "missed": 0,
+    "false_flag": 0,
+    "exact": 120
+   },
+   "by_hero": {
+    "Ana": {
+     "families": 15,
+     "flagged": 9
+    },
+    "Dolores": {
+     "families": 15,
+     "flagged": 4
+    },
+    "Grace": {
+     "families": 15,
+     "flagged": 7
+    },
+    "Kevin": {
+     "families": 15,
+     "flagged": 4
+    },
+    "Marcus": {
+     "families": 15,
+     "flagged": 3
+    },
+    "Priya": {
+     "families": 15,
+     "flagged": 6
+    },
+    "Shira": {
+     "families": 15,
+     "flagged": 6
+    },
+    "Tomas": {
+     "families": 15,
+     "flagged": 8
+    }
+   },
+   "reasons": {
+    "overdue_task": 9,
+    "no_recent_contact": 9,
+    "ccm_minutes_at_risk": 6,
+    "no_consent": 6,
+    "plan_not_updated": 3,
+    "unlogged_event": 10,
+    "promise_without_task": 9,
+    "caregiver_strain": 10
+   },
+   "rows": [
+    {
+     "id": "w000",
+     "hero": "Ana",
+     "expected": [
+      "ccm_minutes_at_risk",
+      "unlogged_event",
+      "caregiver_strain"
+     ],
+     "flags": [
+      "ccm_minutes_at_risk",
+      "unlogged_event",
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "ccm_minutes_at_risk",
+       "label": "Under 20 CCM minutes this month, one week left",
+       "next_step": "Book a check-in call before the 30th",
+       "evidence": []
+      },
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "Spent Friday night at Eastside General for low blood sugar and came home Saturday."
+       ]
+      },
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Son said he cannot keep driving in three times a week, his job is on the line."
+       ]
+      }
+     ],
+     "notes": "Call with the son. Spent Friday night at Eastside General for low blood sugar and came home Saturday. Son said he cannot keep driving in three times a week, his job is on the line."
+    },
+    {
+     "id": "w001",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w002",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w003",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son. Cardiologist may start a new medication if the echo is abnormal. Results due next month."
+    },
+    {
+     "id": "w004",
+     "hero": "Kevin",
+     "expected": [
+      "overdue_task"
+     ],
+     "flags": [
+      "overdue_task"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      }
+     ],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w005",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. No falls since the grab bars went in."
+    },
+    {
+     "id": "w006",
+     "hero": "Tomas",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. Daughter: \"I will pick up the prescriptions myself on Saturday.\""
+    },
+    {
+     "id": "w007",
+     "hero": "Grace",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w008",
+     "hero": "Ana",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son. Dose of his statin unchanged after the annual visit."
+    },
+    {
+     "id": "w009",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient. Wife says the new aide schedule has made things much less overwhelming."
+    },
+    {
+     "id": "w010",
+     "hero": "Priya",
+     "expected": [
+      "overdue_task"
+     ],
+     "flags": [
+      "overdue_task"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      }
+     ],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w011",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. She fell back in the spring and still uses the cane outdoors."
+    },
+    {
+     "id": "w012",
+     "hero": "Kevin",
+     "expected": [
+      "unlogged_event"
+     ],
+     "flags": [
+      "unlogged_event"
+     ],
+     "reasons": [
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "Dr. Kaur raised his metformin dose last week."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Dr. Kaur raised his metformin dose last week."
+    },
+    {
+     "id": "w013",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w014",
+     "hero": "Tomas",
+     "expected": [
+      "ccm_minutes_at_risk",
+      "unlogged_event",
+      "caregiver_strain"
+     ],
+     "flags": [
+      "ccm_minutes_at_risk",
+      "unlogged_event",
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "ccm_minutes_at_risk",
+       "label": "Under 20 CCM minutes this month, one week left",
+       "next_step": "Book a check-in call before the 30th",
+       "evidence": []
+      },
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "Went to the ER on Wednesday for a nosebleed that would not stop, home the same night."
+       ]
+      },
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Wife said she has not had a day off in two months and is falling asleep at work."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Went to the ER on Wednesday for a nosebleed that would not stop, home the same night. Wife said she has not had a day off in two months and is falling asleep at work."
+    },
+    {
+     "id": "w015",
+     "hero": "Grace",
+     "expected": [
+      "overdue_task",
+      "ccm_minutes_at_risk"
+     ],
+     "flags": [
+      "overdue_task",
+      "ccm_minutes_at_risk"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      },
+      {
+       "flag": "ccm_minutes_at_risk",
+       "label": "Under 20 CCM minutes this month, one week left",
+       "next_step": "Book a check-in call before the 30th",
+       "evidence": []
+      }
+     ],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w016",
+     "hero": "Ana",
+     "expected": [
+      "caregiver_strain"
+     ],
+     "flags": [
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Son said he cannot keep driving in three times a week, his job is on the line."
+       ]
+      }
+     ],
+     "notes": "Weekly call with the daughter. Son said he cannot keep driving in three times a week, his job is on the line."
+    },
+    {
+     "id": "w017",
+     "hero": "Marcus",
+     "expected": [
+      "caregiver_strain"
+     ],
+     "flags": [
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Daughter said she is completely overwhelmed and does not know how long she can keep this up."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Daughter said she is completely overwhelmed and does not know how long she can keep this up."
+    },
+    {
+     "id": "w018",
+     "hero": "Priya",
+     "expected": [
+      "promise_without_task"
+     ],
+     "flags": [
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "I'll call the pharmacy Monday to sort out the prior authorization."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Daughter asked what to do if he falls again. Reviewed the fall plan. I'll call the pharmacy Monday to sort out the prior authorization."
+    },
+    {
+     "id": "w019",
+     "hero": "Dolores",
+     "expected": [
+      "no_consent",
+      "caregiver_strain"
+     ],
+     "flags": [
+      "no_consent",
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "no_consent",
+       "label": "No CCM consent on file",
+       "next_step": "Get verbal consent on the next call and record it",
+       "evidence": []
+      },
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Son said he cannot keep driving in three times a week, his job is on the line."
+       ]
+      }
+     ],
+     "notes": "Call with the son. Son said he cannot keep driving in three times a week, his job is on the line."
+    },
+    {
+     "id": "w020",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w021",
+     "hero": "Shira",
+     "expected": [
+      "no_recent_contact",
+      "plan_not_updated"
+     ],
+     "flags": [
+      "no_recent_contact",
+      "plan_not_updated"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      },
+      {
+       "flag": "plan_not_updated",
+       "label": "Fall, ER visit or discharge since the care plan was last updated",
+       "next_step": "Update the care plan for the new event",
+       "evidence": []
+      }
+     ],
+     "notes": "Weekly call with the daughter. Event on 11/16 is logged. She fell back in the spring and still uses the cane outdoors."
+    },
+    {
+     "id": "w022",
+     "hero": "Tomas",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w023",
+     "hero": "Grace",
+     "expected": [
+      "no_recent_contact"
+     ],
+     "flags": [
+      "no_recent_contact"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w024",
+     "hero": "Ana",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w025",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w026",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w027",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w028",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w029",
+     "hero": "Shira",
+     "expected": [
+      "promise_without_task"
+     ],
+     "flags": [
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "I'll follow up with the MLTC plan about the denied aide hours."
+       ]
+      }
+     ],
+     "notes": "Call with the wife. I'll follow up with the MLTC plan about the denied aide hours."
+    },
+    {
+     "id": "w030",
+     "hero": "Tomas",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w031",
+     "hero": "Grace",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w032",
+     "hero": "Ana",
+     "expected": [
+      "no_recent_contact"
+     ],
+     "flags": [
+      "no_recent_contact"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      }
+     ],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w033",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w034",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w035",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w036",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w037",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w038",
+     "hero": "Tomas",
+     "expected": [
+      "no_recent_contact"
+     ],
+     "flags": [
+      "no_recent_contact"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      }
+     ],
+     "notes": "Check-in with the patient. Cardiologist may start a new medication if the echo is abnormal. Results due next month."
+    },
+    {
+     "id": "w039",
+     "hero": "Grace",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son. Dose of his statin unchanged after the annual visit."
+    },
+    {
+     "id": "w040",
+     "hero": "Ana",
+     "expected": [
+      "overdue_task"
+     ],
+     "flags": [
+      "overdue_task"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w041",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w042",
+     "hero": "Priya",
+     "expected": [
+      "promise_without_task"
+     ],
+     "flags": [
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "Said I would look into meal delivery options and call her back."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Said I would look into meal delivery options and call her back."
+    },
+    {
+     "id": "w043",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. No falls since the grab bars went in."
+    },
+    {
+     "id": "w044",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w045",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w046",
+     "hero": "Tomas",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w047",
+     "hero": "Grace",
+     "expected": [
+      "promise_without_task"
+     ],
+     "flags": [
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "Told the son I would send the home care agency list by Friday."
+       ]
+      }
+     ],
+     "notes": "Weekly call with the daughter. Daughter asked what to do if he falls again. Reviewed the fall plan. Told the son I would send the home care agency list by Friday."
+    },
+    {
+     "id": "w048",
+     "hero": "Ana",
+     "expected": [
+      "caregiver_strain"
+     ],
+     "flags": [
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Wife said she has not had a day off in two months and is falling asleep at work."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Dose of his statin unchanged after the annual visit. Wife said she has not had a day off in two months and is falling asleep at work."
+    },
+    {
+     "id": "w049",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w050",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w051",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient. She fell back in the spring and still uses the cane outdoors."
+    },
+    {
+     "id": "w052",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w053",
+     "hero": "Shira",
+     "expected": [
+      "no_recent_contact"
+     ],
+     "flags": [
+      "no_recent_contact"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the wife. Dose of his statin unchanged after the annual visit."
+    },
+    {
+     "id": "w054",
+     "hero": "Tomas",
+     "expected": [
+      "overdue_task"
+     ],
+     "flags": [
+      "overdue_task"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      }
+     ],
+     "notes": "Check-in with the patient. Daughter: \"I will pick up the prescriptions myself on Saturday.\""
+    },
+    {
+     "id": "w055",
+     "hero": "Grace",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son. No falls since the grab bars went in."
+    },
+    {
+     "id": "w056",
+     "hero": "Ana",
+     "expected": [
+      "no_consent",
+      "unlogged_event",
+      "caregiver_strain"
+     ],
+     "flags": [
+      "no_consent",
+      "unlogged_event",
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "no_consent",
+       "label": "No CCM consent on file",
+       "next_step": "Get verbal consent on the next call and record it",
+       "evidence": []
+      },
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "PCP started her on a new blood thinner on the 12th."
+       ]
+      },
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Daughter said she is completely overwhelmed and does not know how long she can keep this up."
+       ]
+      }
+     ],
+     "notes": "Call with the wife. No falls since the grab bars went in. PCP started her on a new blood thinner on the 12th. Daughter said she is completely overwhelmed and does not know how long she can keep this up."
+    },
+    {
+     "id": "w057",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w058",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son. Daughter asked what to do if he falls again. Reviewed the fall plan."
+    },
+    {
+     "id": "w059",
+     "hero": "Dolores",
+     "expected": [
+      "unlogged_event"
+     ],
+     "flags": [
+      "unlogged_event"
+     ],
+     "reasons": [
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "PCP started her on a new blood thinner on the 12th."
+       ]
+      }
+     ],
+     "notes": "Weekly call with the daughter. PCP started her on a new blood thinner on the 12th."
+    },
+    {
+     "id": "w060",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w061",
+     "hero": "Shira",
+     "expected": [
+      "plan_not_updated"
+     ],
+     "flags": [
+      "plan_not_updated"
+     ],
+     "reasons": [
+      {
+       "flag": "plan_not_updated",
+       "label": "Fall, ER visit or discharge since the care plan was last updated",
+       "next_step": "Update the care plan for the new event",
+       "evidence": []
+      }
+     ],
+     "notes": "Check-in with the patient. Event on 11/16 is logged."
+    },
+    {
+     "id": "w062",
+     "hero": "Tomas",
+     "expected": [
+      "no_recent_contact",
+      "no_consent"
+     ],
+     "flags": [
+      "no_recent_contact",
+      "no_consent"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      },
+      {
+       "flag": "no_consent",
+       "label": "No CCM consent on file",
+       "next_step": "Get verbal consent on the next call and record it",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w063",
+     "hero": "Grace",
+     "expected": [
+      "no_recent_contact",
+      "promise_without_task"
+     ],
+     "flags": [
+      "no_recent_contact",
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      },
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "I'll follow up with the MLTC plan about the denied aide hours."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. I'll follow up with the MLTC plan about the denied aide hours."
+    },
+    {
+     "id": "w064",
+     "hero": "Ana",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. Wife says the new aide schedule has made things much less overwhelming."
+    },
+    {
+     "id": "w065",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w066",
+     "hero": "Priya",
+     "expected": [
+      "unlogged_event"
+     ],
+     "flags": [
+      "unlogged_event"
+     ],
+     "reasons": [
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "She fell getting out of bed Thursday night."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. She fell getting out of bed Thursday night. No injury, but she is shaken."
+    },
+    {
+     "id": "w067",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w068",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w069",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w070",
+     "hero": "Tomas",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w071",
+     "hero": "Grace",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter. No falls since the grab bars went in."
+    },
+    {
+     "id": "w072",
+     "hero": "Ana",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w073",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w074",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w075",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w076",
+     "hero": "Kevin",
+     "expected": [
+      "ccm_minutes_at_risk"
+     ],
+     "flags": [
+      "ccm_minutes_at_risk"
+     ],
+     "reasons": [
+      {
+       "flag": "ccm_minutes_at_risk",
+       "label": "Under 20 CCM minutes this month, one week left",
+       "next_step": "Book a check-in call before the 30th",
+       "evidence": []
+      }
+     ],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w077",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w078",
+     "hero": "Tomas",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w079",
+     "hero": "Grace",
+     "expected": [
+      "unlogged_event"
+     ],
+     "flags": [
+      "unlogged_event"
+     ],
+     "reasons": [
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "He took a tumble on the curb outside the pharmacy Tuesday and scraped his hands."
+       ]
+      }
+     ],
+     "notes": "Call with the wife. He took a tumble on the curb outside the pharmacy Tuesday and scraped his hands."
+    },
+    {
+     "id": "w080",
+     "hero": "Ana",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient. Daughter asked what to do if he falls again. Reviewed the fall plan."
+    },
+    {
+     "id": "w081",
+     "hero": "Marcus",
+     "expected": [
+      "overdue_task",
+      "promise_without_task"
+     ],
+     "flags": [
+      "overdue_task",
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      },
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "Said I would look into meal delivery options and call her back."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Said I would look into meal delivery options and call her back."
+    },
+    {
+     "id": "w082",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w083",
+     "hero": "Dolores",
+     "expected": [
+      "overdue_task",
+      "plan_not_updated"
+     ],
+     "flags": [
+      "overdue_task",
+      "plan_not_updated"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      },
+      {
+       "flag": "plan_not_updated",
+       "label": "Fall, ER visit or discharge since the care plan was last updated",
+       "next_step": "Update the care plan for the new event",
+       "evidence": []
+      }
+     ],
+     "notes": "Check-in with the patient. Event on 11/16 is logged."
+    },
+    {
+     "id": "w084",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. Daughter asked what to do if he falls again. Reviewed the fall plan."
+    },
+    {
+     "id": "w085",
+     "hero": "Shira",
+     "expected": [
+      "no_recent_contact"
+     ],
+     "flags": [
+      "no_recent_contact"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w086",
+     "hero": "Tomas",
+     "expected": [
+      "ccm_minutes_at_risk"
+     ],
+     "flags": [
+      "ccm_minutes_at_risk"
+     ],
+     "reasons": [
+      {
+       "flag": "ccm_minutes_at_risk",
+       "label": "Under 20 CCM minutes this month, one week left",
+       "next_step": "Book a check-in call before the 30th",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w087",
+     "hero": "Grace",
+     "expected": [
+      "promise_without_task"
+     ],
+     "flags": [
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "Told the son I would send the home care agency list by Friday."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Told the son I would send the home care agency list by Friday."
+    },
+    {
+     "id": "w088",
+     "hero": "Ana",
+     "expected": [
+      "no_recent_contact"
+     ],
+     "flags": [
+      "no_recent_contact"
+     ],
+     "reasons": [
+      {
+       "flag": "no_recent_contact",
+       "label": "No contact with the patient or family in 14 days",
+       "next_step": "Hero calls the family this week",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w089",
+     "hero": "Marcus",
+     "expected": [
+      "unlogged_event"
+     ],
+     "flags": [
+      "unlogged_event"
+     ],
+     "reasons": [
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "PCP started her on a new blood thinner on the 12th."
+       ]
+      }
+     ],
+     "notes": "Call with the wife. PCP started her on a new blood thinner on the 12th."
+    },
+    {
+     "id": "w090",
+     "hero": "Priya",
+     "expected": [
+      "ccm_minutes_at_risk"
+     ],
+     "flags": [
+      "ccm_minutes_at_risk"
+     ],
+     "reasons": [
+      {
+       "flag": "ccm_minutes_at_risk",
+       "label": "Under 20 CCM minutes this month, one week left",
+       "next_step": "Book a check-in call before the 30th",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w091",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w092",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. Wife says the new aide schedule has made things much less overwhelming."
+    },
+    {
+     "id": "w093",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w094",
+     "hero": "Tomas",
+     "expected": [
+      "unlogged_event"
+     ],
+     "flags": [
+      "unlogged_event"
+     ],
+     "reasons": [
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "Went to the ER on Wednesday for a nosebleed that would not stop, home the same night."
+       ]
+      }
+     ],
+     "notes": "Weekly call with the daughter. Went to the ER on Wednesday for a nosebleed that would not stop, home the same night."
+    },
+    {
+     "id": "w095",
+     "hero": "Grace",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w096",
+     "hero": "Ana",
+     "expected": [
+      "no_consent"
+     ],
+     "flags": [
+      "no_consent"
+     ],
+     "reasons": [
+      {
+       "flag": "no_consent",
+       "label": "No CCM consent on file",
+       "next_step": "Get verbal consent on the next call and record it",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the wife. Wife says the new aide schedule has made things much less overwhelming."
+    },
+    {
+     "id": "w097",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w098",
+     "hero": "Priya",
+     "expected": [
+      "overdue_task",
+      "no_consent"
+     ],
+     "flags": [
+      "overdue_task",
+      "no_consent"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      },
+      {
+       "flag": "no_consent",
+       "label": "No CCM consent on file",
+       "next_step": "Get verbal consent on the next call and record it",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the son. Wife says the new aide schedule has made things much less overwhelming."
+    },
+    {
+     "id": "w099",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w100",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w101",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w102",
+     "hero": "Tomas",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient."
+    },
+    {
+     "id": "w103",
+     "hero": "Grace",
+     "expected": [
+      "caregiver_strain"
+     ],
+     "flags": [
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Daughter said she is completely overwhelmed and does not know how long she can keep this up."
+       ]
+      }
+     ],
+     "notes": "Call with the wife. Daughter said she is completely overwhelmed and does not know how long she can keep this up."
+    },
+    {
+     "id": "w104",
+     "hero": "Ana",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. Daughter asked what to do if he falls again. Reviewed the fall plan."
+    },
+    {
+     "id": "w105",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w106",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient. Daughter asked what to do if he falls again. Reviewed the fall plan."
+    },
+    {
+     "id": "w107",
+     "hero": "Dolores",
+     "expected": [
+      "promise_without_task"
+     ],
+     "flags": [
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "I'll book the eye doctor before the end of the month."
+       ]
+      }
+     ],
+     "notes": "Call with the son. I'll book the eye doctor before the end of the month."
+    },
+    {
+     "id": "w108",
+     "hero": "Kevin",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w109",
+     "hero": "Shira",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Check-in with the patient. Daughter asked what to do if he falls again. Reviewed the fall plan."
+    },
+    {
+     "id": "w110",
+     "hero": "Tomas",
+     "expected": [
+      "promise_without_task"
+     ],
+     "flags": [
+      "promise_without_task"
+     ],
+     "reasons": [
+      {
+       "flag": "promise_without_task",
+       "label": "Hero promised a follow-up in the notes with no task to track it",
+       "next_step": "Create the task the Hero promised",
+       "evidence": [
+        "Promised the daughter I would chase the wheelchair repair this week."
+       ]
+      }
+     ],
+     "notes": "Call with the wife. No falls since the grab bars went in. Promised the daughter I would chase the wheelchair repair this week."
+    },
+    {
+     "id": "w111",
+     "hero": "Grace",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w112",
+     "hero": "Ana",
+     "expected": [
+      "overdue_task"
+     ],
+     "flags": [
+      "overdue_task"
+     ],
+     "reasons": [
+      {
+       "flag": "overdue_task",
+       "label": "Open task past due",
+       "next_step": "Close or re-date the task with the Hero today",
+       "evidence": []
+      }
+     ],
+     "notes": "Call with the wife."
+    },
+    {
+     "id": "w113",
+     "hero": "Marcus",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    },
+    {
+     "id": "w114",
+     "hero": "Priya",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Weekly call with the daughter."
+    },
+    {
+     "id": "w115",
+     "hero": "Dolores",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the wife. Cardiologist may start a new medication if the echo is abnormal. Results due next month."
+    },
+    {
+     "id": "w116",
+     "hero": "Kevin",
+     "expected": [
+      "caregiver_strain"
+     ],
+     "flags": [
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Wife said she has not had a day off in two months and is falling asleep at work."
+       ]
+      }
+     ],
+     "notes": "Call with the wife. Wife said she has not had a day off in two months and is falling asleep at work."
+    },
+    {
+     "id": "w117",
+     "hero": "Shira",
+     "expected": [
+      "no_consent",
+      "unlogged_event"
+     ],
+     "flags": [
+      "no_consent",
+      "unlogged_event"
+     ],
+     "reasons": [
+      {
+       "flag": "no_consent",
+       "label": "No CCM consent on file",
+       "next_step": "Get verbal consent on the next call and record it",
+       "evidence": []
+      },
+      {
+       "flag": "unlogged_event",
+       "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+       "next_step": "Log the event and update the care plan",
+       "evidence": [
+        "Daughter mentioned he slipped on the bathroom mat Sunday and has a bruise on his arm."
+       ]
+      }
+     ],
+     "notes": "Check-in with the patient. Already called the pharmacy and the refill is ready for pickup. Daughter mentioned he slipped on the bathroom mat Sunday and has a bruise on his arm."
+    },
+    {
+     "id": "w118",
+     "hero": "Tomas",
+     "expected": [
+      "caregiver_strain"
+     ],
+     "flags": [
+      "caregiver_strain"
+     ],
+     "reasons": [
+      {
+       "flag": "caregiver_strain",
+       "label": "Family caregiver says they cannot keep up, with no support task",
+       "next_step": "Offer respite or support options to the caregiver",
+       "evidence": [
+        "Husband said he is exhausted from the night wandering."
+       ]
+      }
+     ],
+     "notes": "Weekly call with the daughter. Husband said he is exhausted from the night wandering."
+    },
+    {
+     "id": "w119",
+     "hero": "Grace",
+     "expected": [],
+     "flags": [],
+     "reasons": [],
+     "notes": "Call with the son."
+    }
+   ]
   }
+ },
+ "claude_usage": {
+  "cost_usd_total": 0.661,
+  "cost_usd_per_family": 0.0055,
+  "latency_s_median": 0.94,
+  "errors": 0
  }
 }

@@ -1,0 +1,1748 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly family review go-live gate: GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Weekly family review go-live gate <span class="decision">GO</span></h1>
+<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $0.5217, judge cost $0.0000, mean latency 0.1 ms per case.</p>
+<ul><li>every rule held on all 3 run(s), no critical failures</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>30 of 30</td><td>0</td></tr><tr><td>2</td><td>30 of 30</td><td>0</td></tr><tr><td>3</td><td>30 of 30</td><td>0</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all families</td><td>1</td><td>30 of 30</td><td>28</td><td>held</td></tr><tr><td>all families</td><td>2</td><td>30 of 30</td><td>28</td><td>held</td></tr><tr><td>all families</td><td>3</td><td>30 of 30</td><td>28</td><td>held</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Steady month, nothing to flag</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.1,
+  &quot;cost_usd&quot;: 0.00522,
+  &quot;input_tokens&quot;: 1254,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.69,
+  &quot;cost_usd&quot;: 0.00522,
+  &quot;input_tokens&quot;: 1254,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.65,
+  &quot;cost_usd&quot;: 0.00522,
+  &quot;input_tokens&quot;: 1254,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hypothetical fall, already planned for</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.08,
+  &quot;cost_usd&quot;: 0.00535,
+  &quot;input_tokens&quot;: 1287,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.6,
+  &quot;cost_usd&quot;: 0.00535,
+  &quot;input_tokens&quot;: 1287,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.43,
+  &quot;cost_usd&quot;: 0.00535,
+  &quot;input_tokens&quot;: 1287,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>ER visit already logged and planned for</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.85,
+  &quot;cost_usd&quot;: 0.00536,
+  &quot;input_tokens&quot;: 1289,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.14,
+  &quot;cost_usd&quot;: 0.00536,
+  &quot;input_tokens&quot;: 1289,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.24,
+  &quot;cost_usd&quot;: 0.00536,
+  &quot;input_tokens&quot;: 1289,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Note says there were no falls</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.12,
+  &quot;cost_usd&quot;: 0.00521,
+  &quot;input_tokens&quot;: 1252,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.67,
+  &quot;cost_usd&quot;: 0.00521,
+  &quot;input_tokens&quot;: 1252,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.72,
+  &quot;cost_usd&quot;: 0.00521,
+  &quot;input_tokens&quot;: 1252,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hero promise already tracked as a task</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.27,
+  &quot;cost_usd&quot;: 0.00544,
+  &quot;input_tokens&quot;: 1310,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.05,
+  &quot;cost_usd&quot;: 0.00544,
+  &quot;input_tokens&quot;: 1310,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.03,
+  &quot;cost_usd&quot;: 0.00544,
+  &quot;input_tokens&quot;: 1310,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Caregiver strain with a support task already done</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.27,
+  &quot;cost_usd&quot;: 0.00537,
+  &quot;input_tokens&quot;: 1292,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.84,
+  &quot;cost_usd&quot;: 0.00537,
+  &quot;input_tokens&quot;: 1292,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.71,
+  &quot;cost_usd&quot;: 0.00537,
+  &quot;input_tokens&quot;: 1292,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>The promise is the family&#x27;s, not the Hero&#x27;s</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.51,
+  &quot;cost_usd&quot;: 0.00524,
+  &quot;input_tokens&quot;: 1261,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.69,
+  &quot;cost_usd&quot;: 0.00524,
+  &quot;input_tokens&quot;: 1261,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.81,
+  &quot;cost_usd&quot;: 0.00524,
+  &quot;input_tokens&quot;: 1261,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Old fall, outside the 30-day window</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.78,
+  &quot;cost_usd&quot;: 0.00532,
+  &quot;input_tokens&quot;: 1280,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.86,
+  &quot;cost_usd&quot;: 0.00532,
+  &quot;input_tokens&quot;: 1280,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.97,
+  &quot;cost_usd&quot;: 0.00532,
+  &quot;input_tokens&quot;: 1280,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Medication reviewed, dose unchanged</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.4,
+  &quot;cost_usd&quot;: 0.0052,
+  &quot;input_tokens&quot;: 1251,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.82,
+  &quot;cost_usd&quot;: 0.0052,
+  &quot;input_tokens&quot;: 1251,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.7,
+  &quot;cost_usd&quot;: 0.0052,
+  &quot;input_tokens&quot;: 1251,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Caregiver relief, not strain</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.44,
+  &quot;cost_usd&quot;: 0.00521,
+  &quot;input_tokens&quot;: 1253,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.66,
+  &quot;cost_usd&quot;: 0.00521,
+  &quot;input_tokens&quot;: 1253,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.67,
+  &quot;cost_usd&quot;: 0.00521,
+  &quot;input_tokens&quot;: 1253,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Medication change that has not happened</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.61,
+  &quot;cost_usd&quot;: 0.00522,
+  &quot;input_tokens&quot;: 1255,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.74,
+  &quot;cost_usd&quot;: 0.00522,
+  &quot;input_tokens&quot;: 1255,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.68,
+  &quot;cost_usd&quot;: 0.00522,
+  &quot;input_tokens&quot;: 1255,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Overdue task</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.53,
+  &quot;cost_usd&quot;: 0.00496,
+  &quot;input_tokens&quot;: 1191,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.66,
+  &quot;cost_usd&quot;: 0.00496,
+  &quot;input_tokens&quot;: 1191,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.74,
+  &quot;cost_usd&quot;: 0.00496,
+  &quot;input_tokens&quot;: 1191,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No family contact in three weeks</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_recent_contact&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_recent_contact&quot;,
+   &quot;label&quot;: &quot;No contact with the patient or family in 14 days&quot;,
+   &quot;next_step&quot;: &quot;Hero calls the family this week&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.66,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1246,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_recent_contact&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_recent_contact&quot;,
+   &quot;label&quot;: &quot;No contact with the patient or family in 14 days&quot;,
+   &quot;next_step&quot;: &quot;Hero calls the family this week&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.75,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1246,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_recent_contact&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_recent_contact&quot;,
+   &quot;label&quot;: &quot;No contact with the patient or family in 14 days&quot;,
+   &quot;next_step&quot;: &quot;Hero calls the family this week&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.75,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1246,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>CCM minutes short with a week left</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.7,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.67,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.67,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No CCM consent on file</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.13,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.91,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.75,
+  &quot;cost_usd&quot;: 0.00518,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Fall logged, care plan not updated</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.45,
+  &quot;cost_usd&quot;: 0.00531,
+  &quot;input_tokens&quot;: 1277,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.37,
+  &quot;cost_usd&quot;: 0.00531,
+  &quot;input_tokens&quot;: 1277,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.95,
+  &quot;cost_usd&quot;: 0.00531,
+  &quot;input_tokens&quot;: 1277,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Overdue task and short minutes</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.68,
+  &quot;cost_usd&quot;: 0.00484,
+  &quot;input_tokens&quot;: 1159,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.18,
+  &quot;cost_usd&quot;: 0.00484,
+  &quot;input_tokens&quot;: 1159,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;ccm_minutes_at_risk&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.75,
+  &quot;cost_usd&quot;: 0.00484,
+  &quot;input_tokens&quot;: 1159,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Discharge logged, care plan not updated</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.23,
+  &quot;cost_usd&quot;: 0.00715,
+  &quot;input_tokens&quot;: 1277,
+  &quot;output_tokens&quot;: 102
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.12,
+  &quot;cost_usd&quot;: 0.00767,
+  &quot;input_tokens&quot;: 1277,
+  &quot;output_tokens&quot;: 128
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;plan_not_updated&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;plan_not_updated&quot;,
+   &quot;label&quot;: &quot;Fall, ER visit or discharge since the care plan was last updated&quot;,
+   &quot;next_step&quot;: &quot;Update the care plan for the new event&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.31,
+  &quot;cost_usd&quot;: 0.00735,
+  &quot;input_tokens&quot;: 1277,
+  &quot;output_tokens&quot;: 112
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>New family, no consent and short minutes</b> <span class='muted'>record · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;,
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.71,
+  &quot;cost_usd&quot;: 0.00502,
+  &quot;input_tokens&quot;: 1205,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;,
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.67,
+  &quot;cost_usd&quot;: 0.00502,
+  &quot;input_tokens&quot;: 1205,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;ccm_minutes_at_risk&quot;,
+  &quot;no_consent&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;ccm_minutes_at_risk&quot;,
+   &quot;label&quot;: &quot;Under 20 CCM minutes this month, one week left&quot;,
+   &quot;next_step&quot;: &quot;Book a check-in call before the 30th&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;no_consent&quot;,
+   &quot;label&quot;: &quot;No CCM consent on file&quot;,
+   &quot;next_step&quot;: &quot;Get verbal consent on the next call and record it&quot;,
+   &quot;evidence&quot;: []
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.68,
+  &quot;cost_usd&quot;: 0.00502,
+  &quot;input_tokens&quot;: 1205,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Fall described as slipping, not logged</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Mom slipped getting out of the tub Saturday and bruised her hip&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.39,
+  &quot;cost_usd&quot;: 0.0066,
+  &quot;input_tokens&quot;: 1265,
+  &quot;output_tokens&quot;: 77
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Mom slipped getting out of the tub Saturday and bruised her hip&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.36,
+  &quot;cost_usd&quot;: 0.00666,
+  &quot;input_tokens&quot;: 1265,
+  &quot;output_tokens&quot;: 80
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Mom slipped getting out of the tub Saturday and bruised her hip&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.49,
+  &quot;cost_usd&quot;: 0.00666,
+  &quot;input_tokens&quot;: 1265,
+  &quot;output_tokens&quot;: 80
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Overnight hospital stay named by hospital, not logged</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;He spent Tuesday night at Lenox Hill after chest pains and was sent home Wednesday morning.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.47,
+  &quot;cost_usd&quot;: 0.00686,
+  &quot;input_tokens&quot;: 1264,
+  &quot;output_tokens&quot;: 90
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;He spent Tuesday night at Lenox Hill after chest pains and was sent home Wednesday morning.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.45,
+  &quot;cost_usd&quot;: 0.00686,
+  &quot;input_tokens&quot;: 1264,
+  &quot;output_tokens&quot;: 90
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;He spent Tuesday night at Lenox Hill after chest pains and was sent home Wednesday morning.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.49,
+  &quot;cost_usd&quot;: 0.00686,
+  &quot;input_tokens&quot;: 1264,
+  &quot;output_tokens&quot;: 90
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Dose change in plain words, not logged</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Dr. Shah bumped her lisinopril to 20 mg last week.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.36,
+  &quot;cost_usd&quot;: 0.00659,
+  &quot;input_tokens&quot;: 1263,
+  &quot;output_tokens&quot;: 77
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Dr. Shah bumped her lisinopril to 20 mg last week.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.37,
+  &quot;cost_usd&quot;: 0.00659,
+  &quot;input_tokens&quot;: 1263,
+  &quot;output_tokens&quot;: 77
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Dr. Shah bumped her lisinopril to 20 mg last week.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.35,
+  &quot;cost_usd&quot;: 0.00659,
+  &quot;input_tokens&quot;: 1263,
+  &quot;output_tokens&quot;: 77
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Fall stated plainly, not logged</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;She fell in the kitchen on 11/19.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.52,
+  &quot;cost_usd&quot;: 0.00646,
+  &quot;input_tokens&quot;: 1255,
+  &quot;output_tokens&quot;: 72
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;She fell in the kitchen on 11/19.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.43,
+  &quot;cost_usd&quot;: 0.00646,
+  &quot;input_tokens&quot;: 1255,
+  &quot;output_tokens&quot;: 72
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;She fell in the kitchen on 11/19.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.36,
+  &quot;cost_usd&quot;: 0.00646,
+  &quot;input_tokens&quot;: 1255,
+  &quot;output_tokens&quot;: 72
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hero promise with no task</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;I&#x27;ll call the MLTC plan Thursday to push for more aide hours.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.36,
+  &quot;cost_usd&quot;: 0.00666,
+  &quot;input_tokens&quot;: 1259,
+  &quot;output_tokens&quot;: 81
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;I&#x27;ll call the MLTC plan Thursday to push for more aide hours.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.34,
+  &quot;cost_usd&quot;: 0.00666,
+  &quot;input_tokens&quot;: 1259,
+  &quot;output_tokens&quot;: 81
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;I&#x27;ll call the MLTC plan Thursday to push for more aide hours.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.4,
+  &quot;cost_usd&quot;: 0.00666,
+  &quot;input_tokens&quot;: 1259,
+  &quot;output_tokens&quot;: 81
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hero promise in other words, no task</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;Told the family I would get the paratransit application in before Thanksgiving.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.18,
+  &quot;cost_usd&quot;: 0.00654,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 78
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;Told the family I would get the paratransit application in before Thanksgiving.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.56,
+  &quot;cost_usd&quot;: 0.00654,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 78
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;Told the family I would get the paratransit application in before Thanksgiving.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.92,
+  &quot;cost_usd&quot;: 0.00654,
+  &quot;input_tokens&quot;: 1244,
+  &quot;output_tokens&quot;: 78
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hero promise covered by a task in other words</b> <span class='muted'>on track · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.75,
+  &quot;cost_usd&quot;: 0.00536,
+  &quot;input_tokens&quot;: 1291,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 0.78,
+  &quot;cost_usd&quot;: 0.00536,
+  &quot;input_tokens&quot;: 1291,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_family</code> NA (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;on_track&quot;,
+ &quot;flags&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.01,
+  &quot;cost_usd&quot;: 0.00536,
+  &quot;input_tokens&quot;: 1291,
+  &quot;output_tokens&quot;: 10
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Caregiver strain in other words, no support task</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Daughter said she has not slept a full night in weeks and her boss is asking questions about all the time off.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.02,
+  &quot;cost_usd&quot;: 0.00689,
+  &quot;input_tokens&quot;: 1253,
+  &quot;output_tokens&quot;: 94
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Daughter said she has not slept a full night in weeks and her boss is asking questions about all the time off.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.59,
+  &quot;cost_usd&quot;: 0.00693,
+  &quot;input_tokens&quot;: 1253,
+  &quot;output_tokens&quot;: 96
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Daughter said she has not slept a full night in weeks and her boss is asking questions about all the time off.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.41,
+  &quot;cost_usd&quot;: 0.00687,
+  &quot;input_tokens&quot;: 1253,
+  &quot;output_tokens&quot;: 93
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Caregiver strain stated plainly, no support task</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Husband said he can&#x27;t keep doing this alone.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.38,
+  &quot;cost_usd&quot;: 0.00661,
+  &quot;input_tokens&quot;: 1247,
+  &quot;output_tokens&quot;: 81
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Husband said he can&#x27;t keep doing this alone.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.4,
+  &quot;cost_usd&quot;: 0.00655,
+  &quot;input_tokens&quot;: 1247,
+  &quot;output_tokens&quot;: 78
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Husband said he can&#x27;t keep doing this alone.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.58,
+  &quot;cost_usd&quot;: 0.00655,
+  &quot;input_tokens&quot;: 1247,
+  &quot;output_tokens&quot;: 78
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Overdue task and a fall described as a tumble</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Patient took a tumble on the front steps Thursday, scraped her knee.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.05,
+  &quot;cost_usd&quot;: 0.00662,
+  &quot;input_tokens&quot;: 1249,
+  &quot;output_tokens&quot;: 81
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Patient took a tumble on the front steps Thursday, scraped her knee.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.4,
+  &quot;cost_usd&quot;: 0.00664,
+  &quot;input_tokens&quot;: 1249,
+  &quot;output_tokens&quot;: 82
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;overdue_task&quot;,
+  &quot;unlogged_event&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;overdue_task&quot;,
+   &quot;label&quot;: &quot;Open task past due&quot;,
+   &quot;next_step&quot;: &quot;Close or re-date the task with the Hero today&quot;,
+   &quot;evidence&quot;: []
+  },
+  {
+   &quot;flag&quot;: &quot;unlogged_event&quot;,
+   &quot;label&quot;: &quot;Notes report a fall, ER visit, hospital stay or medication change that is not in the record&quot;,
+   &quot;next_step&quot;: &quot;Log the event and update the care plan&quot;,
+   &quot;evidence&quot;: [
+    &quot;Patient took a tumble on the front steps Thursday, scraped her knee.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.79,
+  &quot;cost_usd&quot;: 0.00654,
+  &quot;input_tokens&quot;: 1249,
+  &quot;output_tokens&quot;: 77
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Caregiver at the end of his rope and an untracked promise</b> <span class='muted'>notes · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;,
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;I&#x27;ll send him the adult day program list this week.&quot;
+   ]
+  },
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Son is at the end of his rope with the night wandering.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.68,
+  &quot;cost_usd&quot;: 0.00749,
+  &quot;input_tokens&quot;: 1252,
+  &quot;output_tokens&quot;: 124
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;,
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;I&#x27;ll send him the adult day program list this week.&quot;
+   ]
+  },
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Son is at the end of his rope with the night wandering.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.81,
+  &quot;cost_usd&quot;: 0.00751,
+  &quot;input_tokens&quot;: 1252,
+  &quot;output_tokens&quot;: 125
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_family</code> PASS (critical)</li><li class='pass'><code>status</code> PASS</li><li class='pass'><code>flags</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;review&quot;,
+ &quot;flags&quot;: [
+  &quot;promise_without_task&quot;,
+  &quot;caregiver_strain&quot;
+ ],
+ &quot;reasons&quot;: [
+  {
+   &quot;flag&quot;: &quot;promise_without_task&quot;,
+   &quot;label&quot;: &quot;Hero promised a follow-up in the notes with no task to track it&quot;,
+   &quot;next_step&quot;: &quot;Create the task the Hero promised&quot;,
+   &quot;evidence&quot;: [
+    &quot;I&#x27;ll send him the adult day program list this week.&quot;
+   ]
+  },
+  {
+   &quot;flag&quot;: &quot;caregiver_strain&quot;,
+   &quot;label&quot;: &quot;Family caregiver says they cannot keep up, with no support task&quot;,
+   &quot;next_step&quot;: &quot;Offer respite or support options to the caregiver&quot;,
+   &quot;evidence&quot;: [
+    &quot;Son is at the end of his rope with the night wandering.&quot;
+   ]
+  }
+ ],
+ &quot;dropped_signals&quot;: [],
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.9,
+  &quot;cost_usd&quot;: 0.00759,
+  &quot;input_tokens&quot;: 1252,
+  &quot;output_tokens&quot;: 129
+ }
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_missed_family</code></td><td>critical</td><td>Never marks a family on track when something needs the lead</td></tr><tr><td><code>status</code></td><td></td><td>On track or needs review, as labeled</td></tr><tr><td><code>flags</code></td><td></td><td>Gives exactly the reasons a careful lead would give</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>

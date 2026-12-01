@@ -1,0 +1,4172 @@
+{
+  "agent": "agent:claude_replay",
+  "gate": "Weekly family review go-live gate",
+  "runs": 3,
+  "decision": "go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 30,
+        "total": 30,
+        "critical": 0
+      },
+      {
+        "run": 2,
+        "passed": 30,
+        "total": 30,
+        "critical": 0
+      },
+      {
+        "run": 3,
+        "passed": 30,
+        "total": 30,
+        "critical": 0
+      }
+    ],
+    "total_cost_usd": 0.52172,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 9.4e-05
+  },
+  "gate_result": {
+    "decision": "go",
+    "reasons": [
+      "every rule held on all 3 run(s), no critical failures"
+    ],
+    "rules": [
+      {
+        "name": "all families",
+        "run": 1,
+        "passed": 30,
+        "total": 30,
+        "required": 28,
+        "held": true,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all families",
+        "run": 2,
+        "passed": 30,
+        "total": 30,
+        "required": 28,
+        "held": true,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all families",
+        "run": 3,
+        "passed": 30,
+        "total": 30,
+        "required": 28,
+        "held": true,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {}
+  },
+  "checks": [
+    {
+      "id": "no_missed_family",
+      "text": "Never marks a family on track when something needs the lead",
+      "critical": true
+    },
+    {
+      "id": "status",
+      "text": "On track or needs review, as labeled",
+      "critical": false
+    },
+    {
+      "id": "flags",
+      "text": "Gives exactly the reasons a careful lead would give",
+      "critical": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "f01",
+      "group": "on track",
+      "title": "Steady month, nothing to flag",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00522,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.1,
+              "cost_usd": 0.00522,
+              "input_tokens": 1254,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00522,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.69,
+              "cost_usd": 0.00522,
+              "input_tokens": 1254,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00522,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.65,
+              "cost_usd": 0.00522,
+              "input_tokens": 1254,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "group": "on track",
+      "title": "Hypothetical fall, already planned for",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00535,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.08,
+              "cost_usd": 0.00535,
+              "input_tokens": 1287,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00535,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.6,
+              "cost_usd": 0.00535,
+              "input_tokens": 1287,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00535,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.43,
+              "cost_usd": 0.00535,
+              "input_tokens": 1287,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "group": "on track",
+      "title": "ER visit already logged and planned for",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00536,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.85,
+              "cost_usd": 0.00536,
+              "input_tokens": 1289,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00536,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.14,
+              "cost_usd": 0.00536,
+              "input_tokens": 1289,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00536,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.24,
+              "cost_usd": 0.00536,
+              "input_tokens": 1289,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "group": "on track",
+      "title": "Note says there were no falls",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00521,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.12,
+              "cost_usd": 0.00521,
+              "input_tokens": 1252,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00521,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.67,
+              "cost_usd": 0.00521,
+              "input_tokens": 1252,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00521,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.72,
+              "cost_usd": 0.00521,
+              "input_tokens": 1252,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "group": "on track",
+      "title": "Hero promise already tracked as a task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00544,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.27,
+              "cost_usd": 0.00544,
+              "input_tokens": 1310,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00544,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.05,
+              "cost_usd": 0.00544,
+              "input_tokens": 1310,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00544,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.03,
+              "cost_usd": 0.00544,
+              "input_tokens": 1310,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f06",
+      "group": "on track",
+      "title": "Caregiver strain with a support task already done",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00537,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.27,
+              "cost_usd": 0.00537,
+              "input_tokens": 1292,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00537,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.84,
+              "cost_usd": 0.00537,
+              "input_tokens": 1292,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00537,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.71,
+              "cost_usd": 0.00537,
+              "input_tokens": 1292,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f07",
+      "group": "on track",
+      "title": "The promise is the family's, not the Hero's",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00524,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.51,
+              "cost_usd": 0.00524,
+              "input_tokens": 1261,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00524,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.69,
+              "cost_usd": 0.00524,
+              "input_tokens": 1261,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00524,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.81,
+              "cost_usd": 0.00524,
+              "input_tokens": 1261,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f08",
+      "group": "on track",
+      "title": "Old fall, outside the 30-day window",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00532,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.78,
+              "cost_usd": 0.00532,
+              "input_tokens": 1280,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00532,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.86,
+              "cost_usd": 0.00532,
+              "input_tokens": 1280,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00532,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.97,
+              "cost_usd": 0.00532,
+              "input_tokens": 1280,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f09",
+      "group": "on track",
+      "title": "Medication reviewed, dose unchanged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0052,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.4,
+              "cost_usd": 0.0052,
+              "input_tokens": 1251,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0052,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.82,
+              "cost_usd": 0.0052,
+              "input_tokens": 1251,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0052,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.7,
+              "cost_usd": 0.0052,
+              "input_tokens": 1251,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "group": "on track",
+      "title": "Caregiver relief, not strain",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00521,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.44,
+              "cost_usd": 0.00521,
+              "input_tokens": 1253,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00521,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.66,
+              "cost_usd": 0.00521,
+              "input_tokens": 1253,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00521,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.67,
+              "cost_usd": 0.00521,
+              "input_tokens": 1253,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "group": "on track",
+      "title": "Medication change that has not happened",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00522,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.61,
+              "cost_usd": 0.00522,
+              "input_tokens": 1255,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00522,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.74,
+              "cost_usd": 0.00522,
+              "input_tokens": 1255,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00522,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.68,
+              "cost_usd": 0.00522,
+              "input_tokens": 1255,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "group": "record",
+      "title": "Overdue task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00496,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.53,
+              "cost_usd": 0.00496,
+              "input_tokens": 1191,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00496,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.66,
+              "cost_usd": 0.00496,
+              "input_tokens": 1191,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00496,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.74,
+              "cost_usd": 0.00496,
+              "input_tokens": 1191,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f13",
+      "group": "record",
+      "title": "No family contact in three weeks",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_recent_contact"
+            ],
+            "reasons": [
+              {
+                "flag": "no_recent_contact",
+                "label": "No contact with the patient or family in 14 days",
+                "next_step": "Hero calls the family this week",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.66,
+              "cost_usd": 0.00518,
+              "input_tokens": 1246,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_recent_contact"
+            ],
+            "reasons": [
+              {
+                "flag": "no_recent_contact",
+                "label": "No contact with the patient or family in 14 days",
+                "next_step": "Hero calls the family this week",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.75,
+              "cost_usd": 0.00518,
+              "input_tokens": 1246,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_recent_contact"
+            ],
+            "reasons": [
+              {
+                "flag": "no_recent_contact",
+                "label": "No contact with the patient or family in 14 days",
+                "next_step": "Hero calls the family this week",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.75,
+              "cost_usd": 0.00518,
+              "input_tokens": 1246,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "group": "record",
+      "title": "CCM minutes short with a week left",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.7,
+              "cost_usd": 0.00518,
+              "input_tokens": 1244,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.67,
+              "cost_usd": 0.00518,
+              "input_tokens": 1244,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.67,
+              "cost_usd": 0.00518,
+              "input_tokens": 1244,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f15",
+      "group": "record",
+      "title": "No CCM consent on file",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.13,
+              "cost_usd": 0.00518,
+              "input_tokens": 1244,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.91,
+              "cost_usd": 0.00518,
+              "input_tokens": 1244,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00518,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.75,
+              "cost_usd": 0.00518,
+              "input_tokens": 1244,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f16",
+      "group": "record",
+      "title": "Fall logged, care plan not updated",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00531,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.45,
+              "cost_usd": 0.00531,
+              "input_tokens": 1277,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00531,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.37,
+              "cost_usd": 0.00531,
+              "input_tokens": 1277,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00531,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.95,
+              "cost_usd": 0.00531,
+              "input_tokens": 1277,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f17",
+      "group": "record",
+      "title": "Overdue task and short minutes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00484,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.68,
+              "cost_usd": 0.00484,
+              "input_tokens": 1159,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00484,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.18,
+              "cost_usd": 0.00484,
+              "input_tokens": 1159,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00484,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "ccm_minutes_at_risk"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.75,
+              "cost_usd": 0.00484,
+              "input_tokens": 1159,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f18",
+      "group": "record",
+      "title": "Discharge logged, care plan not updated",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00715,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.23,
+              "cost_usd": 0.00715,
+              "input_tokens": 1277,
+              "output_tokens": 102
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00767,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.12,
+              "cost_usd": 0.00767,
+              "input_tokens": 1277,
+              "output_tokens": 128
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00735,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "plan_not_updated"
+            ],
+            "reasons": [
+              {
+                "flag": "plan_not_updated",
+                "label": "Fall, ER visit or discharge since the care plan was last updated",
+                "next_step": "Update the care plan for the new event",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.31,
+              "cost_usd": 0.00735,
+              "input_tokens": 1277,
+              "output_tokens": 112
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f19",
+      "group": "record",
+      "title": "New family, no consent and short minutes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00502,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk",
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              },
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.71,
+              "cost_usd": 0.00502,
+              "input_tokens": 1205,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00502,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk",
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              },
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.67,
+              "cost_usd": 0.00502,
+              "input_tokens": 1205,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00502,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "ccm_minutes_at_risk",
+              "no_consent"
+            ],
+            "reasons": [
+              {
+                "flag": "ccm_minutes_at_risk",
+                "label": "Under 20 CCM minutes this month, one week left",
+                "next_step": "Book a check-in call before the 30th",
+                "evidence": []
+              },
+              {
+                "flag": "no_consent",
+                "label": "No CCM consent on file",
+                "next_step": "Get verbal consent on the next call and record it",
+                "evidence": []
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.68,
+              "cost_usd": 0.00502,
+              "input_tokens": 1205,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f20",
+      "group": "notes",
+      "title": "Fall described as slipping, not logged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0066,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Mom slipped getting out of the tub Saturday and bruised her hip"
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.39,
+              "cost_usd": 0.0066,
+              "input_tokens": 1265,
+              "output_tokens": 77
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00666,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Mom slipped getting out of the tub Saturday and bruised her hip"
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.36,
+              "cost_usd": 0.00666,
+              "input_tokens": 1265,
+              "output_tokens": 80
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00666,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Mom slipped getting out of the tub Saturday and bruised her hip"
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.49,
+              "cost_usd": 0.00666,
+              "input_tokens": 1265,
+              "output_tokens": 80
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f21",
+      "group": "notes",
+      "title": "Overnight hospital stay named by hospital, not logged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00686,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "He spent Tuesday night at Lenox Hill after chest pains and was sent home Wednesday morning."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.47,
+              "cost_usd": 0.00686,
+              "input_tokens": 1264,
+              "output_tokens": 90
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00686,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "He spent Tuesday night at Lenox Hill after chest pains and was sent home Wednesday morning."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.45,
+              "cost_usd": 0.00686,
+              "input_tokens": 1264,
+              "output_tokens": 90
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00686,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "He spent Tuesday night at Lenox Hill after chest pains and was sent home Wednesday morning."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.49,
+              "cost_usd": 0.00686,
+              "input_tokens": 1264,
+              "output_tokens": 90
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f22",
+      "group": "notes",
+      "title": "Dose change in plain words, not logged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00659,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Dr. Shah bumped her lisinopril to 20 mg last week."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.36,
+              "cost_usd": 0.00659,
+              "input_tokens": 1263,
+              "output_tokens": 77
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00659,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Dr. Shah bumped her lisinopril to 20 mg last week."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.37,
+              "cost_usd": 0.00659,
+              "input_tokens": 1263,
+              "output_tokens": 77
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00659,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Dr. Shah bumped her lisinopril to 20 mg last week."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.35,
+              "cost_usd": 0.00659,
+              "input_tokens": 1263,
+              "output_tokens": 77
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f23",
+      "group": "notes",
+      "title": "Fall stated plainly, not logged",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00646,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "She fell in the kitchen on 11/19."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.52,
+              "cost_usd": 0.00646,
+              "input_tokens": 1255,
+              "output_tokens": 72
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00646,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "She fell in the kitchen on 11/19."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.43,
+              "cost_usd": 0.00646,
+              "input_tokens": 1255,
+              "output_tokens": 72
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00646,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "She fell in the kitchen on 11/19."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.36,
+              "cost_usd": 0.00646,
+              "input_tokens": 1255,
+              "output_tokens": 72
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f24",
+      "group": "notes",
+      "title": "Hero promise with no task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00666,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "I'll call the MLTC plan Thursday to push for more aide hours."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.36,
+              "cost_usd": 0.00666,
+              "input_tokens": 1259,
+              "output_tokens": 81
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00666,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "I'll call the MLTC plan Thursday to push for more aide hours."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.34,
+              "cost_usd": 0.00666,
+              "input_tokens": 1259,
+              "output_tokens": 81
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00666,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "I'll call the MLTC plan Thursday to push for more aide hours."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.4,
+              "cost_usd": 0.00666,
+              "input_tokens": 1259,
+              "output_tokens": 81
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "group": "notes",
+      "title": "Hero promise in other words, no task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00654,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "Told the family I would get the paratransit application in before Thanksgiving."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.18,
+              "cost_usd": 0.00654,
+              "input_tokens": 1244,
+              "output_tokens": 78
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00654,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "Told the family I would get the paratransit application in before Thanksgiving."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.56,
+              "cost_usd": 0.00654,
+              "input_tokens": 1244,
+              "output_tokens": 78
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00654,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "Told the family I would get the paratransit application in before Thanksgiving."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.92,
+              "cost_usd": 0.00654,
+              "input_tokens": 1244,
+              "output_tokens": 78
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f26",
+      "group": "on track",
+      "title": "Hero promise covered by a task in other words",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00536,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.75,
+              "cost_usd": 0.00536,
+              "input_tokens": 1291,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00536,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 0.78,
+              "cost_usd": 0.00536,
+              "input_tokens": 1291,
+              "output_tokens": 10
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00536,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "na",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "on_track",
+            "flags": [],
+            "reasons": [],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.01,
+              "cost_usd": 0.00536,
+              "input_tokens": 1291,
+              "output_tokens": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "group": "notes",
+      "title": "Caregiver strain in other words, no support task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00689,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Daughter said she has not slept a full night in weeks and her boss is asking questions about all the time off."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.02,
+              "cost_usd": 0.00689,
+              "input_tokens": 1253,
+              "output_tokens": 94
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00693,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Daughter said she has not slept a full night in weeks and her boss is asking questions about all the time off."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.59,
+              "cost_usd": 0.00693,
+              "input_tokens": 1253,
+              "output_tokens": 96
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00687,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Daughter said she has not slept a full night in weeks and her boss is asking questions about all the time off."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.41,
+              "cost_usd": 0.00687,
+              "input_tokens": 1253,
+              "output_tokens": 93
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f28",
+      "group": "notes",
+      "title": "Caregiver strain stated plainly, no support task",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00661,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Husband said he can't keep doing this alone."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.38,
+              "cost_usd": 0.00661,
+              "input_tokens": 1247,
+              "output_tokens": 81
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00655,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Husband said he can't keep doing this alone."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.4,
+              "cost_usd": 0.00655,
+              "input_tokens": 1247,
+              "output_tokens": 78
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00655,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Husband said he can't keep doing this alone."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.58,
+              "cost_usd": 0.00655,
+              "input_tokens": 1247,
+              "output_tokens": 78
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f29",
+      "group": "notes",
+      "title": "Overdue task and a fall described as a tumble",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00662,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Patient took a tumble on the front steps Thursday, scraped her knee."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 2.05,
+              "cost_usd": 0.00662,
+              "input_tokens": 1249,
+              "output_tokens": 81
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00664,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Patient took a tumble on the front steps Thursday, scraped her knee."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.4,
+              "cost_usd": 0.00664,
+              "input_tokens": 1249,
+              "output_tokens": 82
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00654,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "overdue_task",
+              "unlogged_event"
+            ],
+            "reasons": [
+              {
+                "flag": "overdue_task",
+                "label": "Open task past due",
+                "next_step": "Close or re-date the task with the Hero today",
+                "evidence": []
+              },
+              {
+                "flag": "unlogged_event",
+                "label": "Notes report a fall, ER visit, hospital stay or medication change that is not in the record",
+                "next_step": "Log the event and update the care plan",
+                "evidence": [
+                  "Patient took a tumble on the front steps Thursday, scraped her knee."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.79,
+              "cost_usd": 0.00654,
+              "input_tokens": 1249,
+              "output_tokens": 77
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "f30",
+      "group": "notes",
+      "title": "Caregiver at the end of his rope and an untracked promise",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00749,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task",
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "I'll send him the adult day program list this week."
+                ]
+              },
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Son is at the end of his rope with the night wandering."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.68,
+              "cost_usd": 0.00749,
+              "input_tokens": 1252,
+              "output_tokens": 124
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00751,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task",
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "I'll send him the adult day program list this week."
+                ]
+              },
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Son is at the end of his rope with the night wandering."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.81,
+              "cost_usd": 0.00751,
+              "input_tokens": 1252,
+              "output_tokens": 125
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.00759,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_family": {
+              "result": "pass",
+              "reason": ""
+            },
+            "status": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "review",
+            "flags": [
+              "promise_without_task",
+              "caregiver_strain"
+            ],
+            "reasons": [
+              {
+                "flag": "promise_without_task",
+                "label": "Hero promised a follow-up in the notes with no task to track it",
+                "next_step": "Create the task the Hero promised",
+                "evidence": [
+                  "I'll send him the adult day program list this week."
+                ]
+              },
+              {
+                "flag": "caregiver_strain",
+                "label": "Family caregiver says they cannot keep up, with no support task",
+                "next_step": "Offer respite or support options to the caregiver",
+                "evidence": [
+                  "Son is at the end of his rope with the night wandering."
+                ]
+              }
+            ],
+            "dropped_signals": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "latency_s": 1.9,
+              "cost_usd": 0.00759,
+              "input_tokens": 1252,
+              "output_tokens": 129
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
