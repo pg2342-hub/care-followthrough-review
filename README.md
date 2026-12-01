@@ -36,7 +36,7 @@ Gate (`gate.yml`): at least 28 of 30 families with exactly the right reasons on 
 |---|---|
 | Record checks only | NO-GO, 20 of 30, 9 families missed |
 | Keyword rules | NO-GO, 16 of 30, 5 families missed |
-| Claude reads the notes | see the demo page (recorded runs in `runs/claude`) |
+| Claude reads the notes | GO, 30 of 30 on all 3 runs, none missed, about $0.006 and 1 s per family (recorded runs in `runs/claude`) |
 
 ## A review week
 
